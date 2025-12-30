@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://2zqu5phv9l6ywiy6viey2luq5qygrrc0mqbij5tysnkndbbl0u-h842232647.scf.usercontent.goog/01a15763-316a-4574-a1d9-301d8b76f8ad -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjJkYmE3M2IxMjU1ZjVkYjU2ZDZhODNhYmE5YTA2Zjg5YzAwMDI1ZDciLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjU0OTc0OTQ3MjM3Nzk1NTcwNiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJkOGMwOGY0ZGRjNGEtUmlza19NYW5hZ2VyX01hbnVhbF9USC5odG1sLTQwNiJ9LCJleHAiOjE3NjU5NTg0NzMsImlhdCI6MTc2NTk1NDg3MywiYWxnIjoiUlMyNTYifQ.qxrVimENXZctezbibscV73U5HCSsYWho7BLJyAoYYiMMSt9CIq-D_kBQqx_i9bfY99E-_ri-kHzlAf_aFl4ZzAihWHVfFDc2FP8fjt-zIxHxc6H1cBdo1xgbob1pTJSyJhyoTAltJtYDgdtvi1cng4RrwGef36O91Ly5RxyhTA1XDSy22YnuNYAOBjvuSYy1U8D_4LWhLHvqSizkyWgusUwr-K6IR9bxrq_vxJ52IEm_A7kX4Mo-6uYOjKfSOUV3cDpfCb9KyDIxSCb6XuWV5imkClYeuW0FmPeA8hygwDqAKCmm8QKI-OAziNJ6BHesABCUZ4VyRKNupphjiGffqQ","d8c08f4ddc4a-Risk_Manager_Manual_TH.html-406")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เกี่ยวกับตัวจัดการความเสี่ยง (About Risk Manager)</title>
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #f3f4f6;
+            color: #333;
+        }
+        .a4-page {
+            background: white;
+            width: 210mm;
+            min-height: 297mm;
+            padding: 20mm;
+            margin: 20px auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        @media print {
+            body { background: none; }
+            .a4-page { margin: 0; box-shadow: none; width: 100%; }
+        }
+        h1 { color: #1e3a8a; }
+        h2 { color: #1e40af; border-bottom: 2px solid #e5e7eb; padding-bottom: 0.5rem; margin-top: 1.5rem; }
+        h3 { color: #374151; font-weight: bold; margin-top: 1rem; }
+        p { margin-bottom: 0.75rem; line-height: 1.6; text-align: justify; }
+        ul { list-style-type: disc; margin-left: 1.5rem; margin-bottom: 1rem; }
+        li { margin-bottom: 0.5rem; }
+        .diagram-container {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            display: flex;
+            justify-content: center;
+        }
+        .step-box {
+            background: white;
+            border: 2px solid #3b82f6;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 0.9rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.my-4{margin-top:1rem;margin-bottom:1rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.ml-6{margin-left:1.5rem}.ml-8{margin-left:2rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-8{margin-top:2rem}.w-64{width:16rem}.w-80{width:20rem}.cursor-pointer{cursor:pointer}.list-decimal{list-style-type:decimal}.list-disc{list-style-type:disc}.flex-col{flex-direction:column}.items-center{align-items:center}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.border-l-4{border-left-width:4px}.border-t{border-top-width:1px}.border-blue-500{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.pl-4{padding-left:1rem}.pt-4{padding-top:1rem}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.font-bold{font-weight:700}.italic{font-style:italic}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}</style></head>
+<body>
+
+    <!-- PAGE 1 -->
+    <div class="a4-page">
+        <div class="text-right text-gray-500 text-sm mb-4">หน้า 1</div>
+        
+        <h1 class="text-3xl font-bold mb-6">เกี่ยวกับตัวจัดการความเสี่ยง (About Risk Manager)</h1>
+
+        <p class="font-bold">การจัดการความเสี่ยง (Risk Management) สามารถนิยามได้ว่า:</p>
+        <blockquote class="italic border-l-4 border-blue-500 pl-4 py-2 bg-blue-50 my-4 text-gray-700">
+            "กระบวนการที่มีการตัดสินใจยอมรับความเสี่ยงที่ทราบหรือที่ได้รับการประเมิน และ/หรือ การดำเนินการเพื่อลดผลที่ตามมาหรือความน่าจะเป็นที่จะเกิดขึ้น" (ISO 8402:1995 / BS 4778)
+        </blockquote>
+
+        <p>
+            บริษัทเดินเรือมีหน้าที่รับผิดชอบในการระบุความเสี่ยงที่เกี่ยวข้องกับเรือ การปฏิบัติงาน และการค้าของตน เนื่องจากรหัส ISM (ISM Code) ไม่ได้ระบุวิธีการจัดการความเสี่ยงที่ชัดเจนตายตัว จึงขึ้นอยู่กับบริษัทที่จะเลือกวิธีการที่ถูกต้องและเหมาะสมกับองค์กร เรือ และการค้าของตน อย่างไรก็ตาม วิธีการนี้ควรเป็นไปอย่างมีระบบเพื่อให้มั่นใจว่าการประเมินความเสี่ยงนั้นสมบูรณ์และมีประสิทธิภาพ เพื่อนำไปสู่การตอบสนองที่ถูกต้องและมีหลักฐานประกอบกระบวนการตัดสินใจ
+        </p>
+
+        <p>
+            <strong>BASSnet Risk Management</strong> ได้รับการออกแบบมาเพื่อช่วยให้ผู้ใช้สามารถกำหนด ประเมิน และจัดการความเสี่ยงในการปฏิบัติงาน เพื่อให้สอดคล้องกับข้อกำหนดการประเมินความเสี่ยงของ ISM, ISPS และ TMSA
+        </p>
+
+        <p>ระบบนี้ใช้เพื่ออำนวยความสะดวกในเรื่องต่อไปนี้:</p>
+        <ol class="list-decimal ml-6 space-y-2">
+            <li>จัดการกระบวนการระบุการปฏิบัติงานหลักสำหรับเรือและอันตรายที่อาจเกิดขึ้น - โดยเชื่อมโยงกับการปฏิบัติงานตามภารกิจ</li>
+            <li>กำหนดมาตรการควบคุมที่มีอยู่ (Existing control measures) และเอกสารอ้างอิง</li>
+            <li>ประเมินปัจจัยความเสี่ยงที่เหลืออยู่ (Residual risk factors) สำหรับบุคลากร สิ่งแวดล้อม ทรัพย์สิน และการสูญเสียบริการ หลังจากพิจารณามาตรการควบคุมที่มีอยู่แล้ว</li>
+            <li>กำหนดมาตรการควบคุมเพิ่มเติม (Additional control measures) ที่ควรดำเนินการหากความเสี่ยงที่เหลืออยู่นั้นสูง</li>
+            <li>ปรับปรุงความปลอดภัยของเรือ ความมั่นคง ประสิทธิภาพ และชื่อเสียง พร้อมทั้งบรรลุวัตถุประสงค์การจัดการความปลอดภัยของ ISM Code และ TMSA</li>
+        </ol>
+
+        <p class="mt-4">
+            BASSnet™ Risk Management รวมเอาเวิร์กโฟลว์ที่ครอบคลุม ซึ่งมีความสมเหตุสมผลและสอดคล้องกับการปฏิบัติงานทางทะเล ช่วยสร้างความเข้าใจที่ชัดเจนให้กับทั้งผู้ใช้งานในสำนักงานและบนเรือเกี่ยวกับกระบวนการต่างๆ ที่เกี่ยวข้องระหว่างการจัดการความเสี่ยง
+        </p>
+
+        <p>เนื้อหาต่อไปนี้สรุปกระบวนการจัดการความเสี่ยง:</p>
+    </div>
+
+    <!-- PAGE 2 -->
+    <div class="a4-page">
+        <div class="text-right text-gray-500 text-sm mb-4">หน้า 2</div>
+
+        <!-- Simulated Image 1: Risk Management Process Cycle -->
+        <div class="diagram-container">
+            <svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+                <!-- Defs for markers -->
+                <defs>
+                    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+                        <polygon points="0 0, 10 3.5, 0 7" fill="#fb923c"></polygon>
+                    </marker>
+                </defs>
+
+                <!-- Step 1 -->
+                <g transform="translate(50, 50)">
+                    <rect x="0" y="0" width="160" height="60" rx="5" fill="#fef9c3" stroke="#eab308"></rect>
+                    <text x="80" y="25" text-anchor="middle" font-size="10" font-family="Sarabun">สำนักงานหรือเรือ</text>
+                    <text x="80" y="40" text-anchor="middle" font-size="10" font-family="Sarabun">ระบุการปฏิบัติงานและ Matrix</text>
+                    <circle cx="160" cy="30" r="12" fill="#3b82f6" opacity="0.8"></circle>
+                    <text x="160" y="34" text-anchor="middle" fill="white" font-size="12" font-weight="bold">1</text>
+                </g>
+
+                <!-- Step 2 -->
+                <g transform="translate(350, 50)">
+                     <rect x="0" y="0" width="160" height="60" rx="5" fill="#fef9c3" stroke="#eab308"></rect>
+                    <text x="80" y="25" text-anchor="middle" font-size="10" font-family="Sarabun">สำนักงาน/เรือ สร้าง</text>
+                    <text x="80" y="40" text-anchor="middle" font-size="10" font-family="Sarabun">Ops-Hazard Matrix</text>
+                    <circle cx="0" cy="30" r="12" fill="#3b82f6" opacity="0.8"></circle>
+                    <text x="0" y="34" text-anchor="middle" fill="white" font-size="12" font-weight="bold">2</text>
+                </g>
+                
+                <!-- Arrow 1-2 (Simulated Curve) -->
+                <path d="M 220 50 Q 280 10 340 50" fill="none" stroke="#fb923c" stroke-width="4" marker-end="url(#arrowhead)"></path>
+
+                 <!-- Step 3 -->
+                 <g transform="translate(380, 150)">
+                    <rect x="0" y="0" width="160" height="50" rx="5" fill="#fef9c3" stroke="#eab308"></rect>
+                    <text x="80" y="20" text-anchor="middle" font-size="10" font-family="Sarabun">สำนักงานอนุมัติ</text>
+                    <text x="80" y="35" text-anchor="middle" font-size="10" font-family="Sarabun">Ops-hazards Matrix</text>
+                    <circle cx="0" cy="25" r="12" fill="#3b82f6" opacity="0.8"></circle>
+                    <text x="0" y="29" text-anchor="middle" fill="white" font-size="12" font-weight="bold">3</text>
+               </g>
+
+               <!-- Arrow 2-3 -->
+               <path d="M 430 110 Q 450 130 430 150" fill="none" stroke="#fb923c" stroke-width="4" marker-end="url(#arrowhead)"></path>
+
+
+                <!-- Step 4 -->
+                <g transform="translate(380, 240)">
+                    <rect x="0" y="0" width="160" height="60" rx="5" fill="#fef9c3" stroke="#eab308"></rect>
+                    <text x="80" y="20" text-anchor="middle" font-size="10" font-family="Sarabun">สำนักงานแจกจ่าย</text>
+                    <text x="80" y="35" text-anchor="middle" font-size="10" font-family="Sarabun">Matrix ที่อนุมัติแล้วไปยังเรือ</text>
+                    <circle cx="0" cy="30" r="12" fill="#3b82f6" opacity="0.8"></circle>
+                    <text x="0" y="34" text-anchor="middle" fill="white" font-size="12" font-weight="bold">4</text>
+                </g>
+
+                 <!-- Arrow 3-4 -->
+                 <path d="M 430 200 Q 400 220 430 240" fill="none" stroke="#fb923c" stroke-width="4" marker-end="url(#arrowhead)"></path>
+
+                <!-- Step 5 -->
+                <g transform="translate(20, 240)">
+                    <rect x="0" y="0" width="180" height="80" rx="5" fill="#fef9c3" stroke="#eab308"></rect>
+                    <text x="90" y="20" text-anchor="middle" font-size="10" font-family="Sarabun">เรือดำเนินการประเมินความเสี่ยง</text>
+                    <text x="90" y="35" text-anchor="middle" font-size="10" font-family="Sarabun">สำหรับความเสี่ยงที่เหลืออยู่</text>
+                     <text x="90" y="50" text-anchor="middle" font-size="10" font-family="Sarabun">และระบุมาตรการเพิ่มเติม</text>
+                    <circle cx="180" cy="40" r="12" fill="#3b82f6" opacity="0.8"></circle>
+                    <text x="180" y="44" text-anchor="middle" fill="white" font-size="12" font-weight="bold">5</text>
+                </g>
+                 <!-- Arrow 4-5 -->
+                 <path d="M 380 270 Q 280 270 200 270" fill="none" stroke="#fb923c" stroke-width="4" marker-end="url(#arrowhead)"></path>
+
+
+                <!-- Step 6 -->
+                <g transform="translate(20, 340)">
+                     <rect x="0" y="0" width="160" height="50" rx="5" fill="#fef9c3" stroke="#eab308"></rect>
+                    <text x="80" y="20" text-anchor="middle" font-size="10" font-family="Sarabun">ประวัติการประเมินถูกเก็บ</text>
+                    <text x="80" y="35" text-anchor="middle" font-size="10" font-family="Sarabun">ไว้ทั้งบนเรือและสำนักงาน</text>
+                     <circle cx="160" cy="25" r="12" fill="#3b82f6" opacity="0.8"></circle>
+                    <text x="160" y="29" text-anchor="middle" fill="white" font-size="12" font-weight="bold">6</text>
+                </g>
+                 <!-- Arrow 5-6 -->
+                 <path d="M 110 320 Q 110 330 110 340" fill="none" stroke="#fb923c" stroke-width="4" marker-end="url(#arrowhead)"></path>
+
+                <!-- Step 7 -->
+                <g transform="translate(300, 340)">
+                    <rect x="0" y="0" width="160" height="50" rx="5" fill="#fef9c3" stroke="#eab308"></rect>
+                   <text x="80" y="20" text-anchor="middle" font-size="10" font-family="Sarabun">ทบทวน/ปรับปรุงต่อเนื่อง</text>
+                   <text x="80" y="35" text-anchor="middle" font-size="10" font-family="Sarabun">Ops-hazards Matrix</text>
+                    <circle cx="0" cy="25" r="12" fill="#3b82f6" opacity="0.8"></circle>
+                   <text x="0" y="29" text-anchor="middle" fill="white" font-size="12" font-weight="bold">7</text>
+               </g>
+               <!-- Arrow 6-7 -->
+               <path d="M 180 365 Q 240 365 300 365" fill="none" stroke="#fb923c" stroke-width="4" marker-end="url(#arrowhead)"></path>
+                <!-- Arrow 7-1 (Loop back) -->
+                <path d="M 460 365 Q 550 365 550 200 Q 550 50 210 50" fill="none" stroke="#fb923c" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrowhead)"></path>
+
+                <text x="300" y="180" text-anchor="middle" font-weight="bold" font-size="14" fill="#333">กำหนด Ops-Hazard Matrix</text>
+                <text x="300" y="290" text-anchor="middle" font-weight="bold" font-size="14" fill="#333">การประเมินความเสี่ยง</text>
+
+            </svg>
+            <p class="text-center text-sm text-gray-500 mt-2">รูปจำลองกระบวนการจัดการความเสี่ยง (Risk Management Workflow)</p>
+        </div>
+
+        <h2>ภาพรวม (Overview)</h2>
+        <p>
+            Risk Manager มีไว้สำหรับผู้ใช้ในสำนักงานเพื่อดูแลความคืบหน้าของการประเมินความเสี่ยงของกองเรือทั้งหมด โดยจะแสดงระดับความเสี่ยงที่เหลืออยู่ (Residual risk ratings) สำหรับการปฏิบัติงานของเรือแต่ละลำ ซึ่งสามารถเจาะลึกข้อมูล (Drill down) เพื่อดูการประเมินความเสี่ยงจริงที่ดำเนินการ ณ ไซต์งานของเรือลำนั้นๆ ได้
+        </p>
+        <p>
+            การตรวจสอบที่เหมาะสมจะช่วยพิจารณาว่ามาตรการควบคุมปัจจุบันสำหรับการปฏิบัติงานสามารถปรับปรุงเพิ่มเติมเพื่อลดความเสี่ยงได้หรือไม่
+        </p>
+
+        <h2>ระบุและประเมินความเสี่ยง (Identify and Assess Risk)</h2>
+        <p>
+            กำหนดแม่แบบความเสี่ยง (Risk template) สำหรับการปฏิบัติงาน แม่แบบเหล่านี้จะถูกเวียนไปยังกองเรือทั้งหมดและจะกลายเป็นเครื่องมือสำคัญสำหรับเจ้าหน้าที่เรือในการดำเนินการประเมินความเสี่ยง ซึ่งถูกใช้งานใน 2 ระยะ:
+        </p>
+        <ol class="list-decimal ml-6">
+            <li>สร้างและดูแลคลังความเสี่ยง (Build and Maintain Risk Repository)</li>
+            <li>ดำเนินการประเมินความเสี่ยงสำหรับการปฏิบัติงาน/การปฏิบัติงานที่ซับซ้อน (Conduct Risk Assessment for Operations/Complex Operations)</li>
+        </ol>
+
+        <h2>การสร้างและดูแลความเสี่ยง (Building and Maintaining Risk)</h2>
+        <p>
+            นี่คือระยะที่มักจะเริ่มต้นที่สำนักงาน โดยมีการสร้างแม่แบบความเสี่ยงและจัดเก็บไว้ในคลังความเสี่ยง (Master Templates) แม่แบบความเสี่ยงที่ได้รับการตรวจสอบและอนุมัติให้แจกจ่าย เมื่อเวียนไปยังเรือต่างๆ แล้ว สามารถปรับเปลี่ยนให้เฉพาะเจาะจงมากขึ้นกับเรือลำนั้นๆ การปฏิบัติงาน และเส้นทางการค้าได้
+        </p>
+        <p>
+            แม่แบบความเสี่ยงที่มีการแก้ไขจะถูกนำเข้าสู่ลูปการตรวจสอบโดยผู้ใช้ในสำนักงานก่อนที่เจ้าหน้าที่เรือจะนำไปใช้ได้ กระบวนการกำหนดแม่แบบความเสี่ยงแสดงได้ดังภาพ:
+        </p>
+
+    </div>
+
+    <!-- PAGE 3 -->
+    <div class="a4-page">
+        <div class="text-right text-gray-500 text-sm mb-4">หน้า 3</div>
+
+        <!-- Simulated Image 2: Process Flowchart -->
+        <div class="diagram-container flex-col items-center">
+            <div class="step-box w-64 mb-4">ระบุการปฏิบัติงาน<br>(Identify Operation)</div>
+            <svg width="40" height="40" viewBox="0 0 40 40"><path d="M20 0 L20 30 M10 20 L20 30 L30 20" fill="none" stroke="red" stroke-width="4"></path></svg>
+            <div class="step-box w-80 mb-4 mt-2">แต่ละการปฏิบัติงานถูกนิยามโดย<br>ขั้นตอนงานที่เกี่ยวข้องเพื่อดำเนินการ<br>(Job steps involved)</div>
+            <svg width="40" height="40" viewBox="0 0 40 40"><path d="M20 0 L20 30 M10 20 L20 30 L30 20" fill="none" stroke="red" stroke-width="4"></path></svg>
+            <div class="step-box w-64 mb-4 mt-2">ระบุอันตราย<br>(Identify Hazards)</div>
+            <svg width="40" height="40" viewBox="0 0 40 40"><path d="M20 0 L20 30 M10 20 L20 30 L30 20" fill="none" stroke="red" stroke-width="4"></path></svg>
+            <div class="step-box w-64 mt-2">ระบุมาตรการควบคุมปัจจุบัน<br>(List down current controls)</div>
+            
+            <p class="text-center text-sm text-gray-500 mt-4">รูปจำลองขั้นตอนการกำหนดความเสี่ยง</p>
+        </div>
+
+        <h2>ดำเนินการประเมินความเสี่ยงสำหรับการปฏิบัติงาน (Conduct Risk Assessment for Operations)</h2>
+        <p>
+            ระยะนี้มักดำเนินการโดยเจ้าหน้าที่เรือ ซึ่งการประเมินความเสี่ยงจริงจะเกิดขึ้นที่ไซต์งานของเรือ การประเมินความเสี่ยงรวมถึงงานในการประเมินความเสี่ยงที่เหลืออยู่ (Residual risks) โดยพิจารณาจากมาตรการควบคุมปัจจุบันที่ระบุอยู่ในแม่แบบความเสี่ยง
+        </p>
+        <p>
+            ใน <strong>BASSnet™ Risk Manager</strong> ผู้ใช้สามารถประเมินความเสี่ยงที่เหลืออยู่ได้อย่างรวดเร็วตามเมทริกซ์ความเสี่ยงที่กำหนดไว้แล้วในระบบ โดยอิงจากปัจจัยความเสี่ยงของ 'ผลกระทบ X ความน่าจะเป็น' (Consequences X Probability) ระบบจะระบุว่าระดับความเสี่ยงสำหรับความเสี่ยงที่เหลืออยู่นั้นเป็น 'ต่ำ' (Low), 'ปานกลาง' (Medium) หรือ 'สูง' (High) ผู้ใช้สามารถเลือกให้แสดงข้อมูล 'ความน่าจะเป็น' ในรูปแบบ 'เชิงคุณภาพ' (Qualitative) หรือ 'เชิงปริมาณ' (Quantitative) ได้
+        </p>
+        <p>
+            ทะเบียนความเสี่ยง (Risk Register) ให้คุณเลือกตัวเลือกความรุนแรงของความเสี่ยงต่างๆ เพื่อแสดงผล ตัวอย่างเช่น สำหรับวิธีเมทริกซ์ความเสี่ยงเชิงปริมาณ คุณสามารถเลือกให้มีระดับความรุนแรงของความเสี่ยงเป็น ต่ำ, ปานกลาง, สูง หรือ ต่ำมาก, ต่ำ, ปานกลาง, สูง และอื่นๆ ตามที่คุณเลือก จากนั้นคุณสามารถระบุระดับความเสี่ยง (Risk Rating) สำหรับ บุคลากร (Personnel), สิ่งแวดล้อม (Environment), ทรัพย์สิน (Property) และการสูญเสียบริการ (Service Loss) ภายใต้แท็บที่เกี่ยวข้องในทะเบียนนี้ เมทริกซ์ความเสี่ยงจะถูกตั้งค่าตามการเลือกประเภทความรุนแรง
+        </p>
+        <p>
+            ความเสี่ยงที่เหลืออยู่ 4 ประเภท ได้แก่ บุคลากร, สิ่งแวดล้อม, ทรัพย์สิน และการสูญเสียบริการ
+        </p>
+
+        <h2>ดำเนินการประเมินความเสี่ยงสำหรับการปฏิบัติงานที่ซับซ้อน (Conduct Risk Assessment for Complex Operations)</h2>
+        <p>
+            คุณสามารถสร้างการประเมินความเสี่ยงสำหรับการปฏิบัติงานที่ซับซ้อน ซึ่งเกี่ยวข้องกับการปฏิบัติงานมากกว่าหนึ่งอย่าง ตัวอย่างที่คุณอาจต้องการใช้ฟีเจอร์นี้ เช่น เมื่อคุณมีแม่แบบหลักและแบบฟอร์มการประเมินความเสี่ยงสำหรับ 'งานร้อน' (hot work) และ 'การเข้าพื้นที่อับอากาศ' (confined space entry) แต่คุณต้องการดำเนินการปฏิบัติงาน - 'งานร้อนในพื้นที่อับอากาศ'
+        </p>
+
+        <h2>มาตรการควบคุมเพิ่มเติมและการติดตามผล (Additional Control Measures and Follow Up)</h2>
+        <p>
+            <strong>BASSnet™ Risk Management</strong> ยังช่วยให้ผู้ใช้สามารถระบุมาตรการควบคุมเพิ่มเติมเพื่อป้องกัน/ลดผลกระทบของอันตรายที่ระบุไว้ มาตรการควบคุมเพิ่มเติมไม่ได้ผูกติดกับความเสี่ยงเริ่มต้น (Initial Risks) และสามารถเพิ่มเข้าไปได้แม้จะไม่ได้ระบุความเสี่ยงเริ่มต้นก็ตาม
+        </p>
+        <p>
+            นอกจากนี้ยังสามารถแนบเอกสารอ้างอิงแนวปฏิบัติที่ดีที่สุด (Best practice) ที่เหมาะสม และจัดการความคิดเห็นติดตามผลระหว่างผู้ใช้ในสำนักงานและบนเรือได้
+        </p>
+
+        <h2>ประวัติการประเมินความเสี่ยง (Risk Assessment History)</h2>
+        <p>
+            การประเมินความเสี่ยงที่เสร็จสมบูรณ์แล้วจะถูกย้ายไปยังประวัติ (History) ในที่สุด ประวัติการประเมินความเสี่ยงทั้งหมดจะถูกจัดเก็บไว้เพื่อการเก็บบันทึก ช่วยให้ผู้ใช้สามารถดูเส้นทางการตรวจสอบ (Audit trail) ของการดำเนินการที่ทำไปและสถานะความเสี่ยง
+        </p>
+        <p>
+            ประวัติการประเมินความเสี่ยงยังสามารถพิมพ์ออกมาเพื่อใช้อ้างอิงได้
+        </p>
+    </div>
+
+    <!-- PAGE 4 -->
+    <div class="a4-page">
+        <div class="text-right text-gray-500 text-sm mb-4">หน้า 4</div>
+        
+        <h2 class="text-2xl font-bold mb-4">ช่วยเหลือ (HELP)</h2>
+        <p class="font-bold text-lg mb-2">คุณต้องการทำอะไร?</p>
+
+        <ul class="list-disc text-blue-700 ml-8 space-y-2 cursor-pointer">
+            <li><span class="hover:underline">ใช้ภาพรวมการประเมินความเสี่ยง (Use the Risk Assessment Overview)</span></li>
+            <li><span class="hover:underline">เรียนรู้เกี่ยวกับการระบุและประเมิน (Learn About Identify and Assess)</span></li>
+            <li><span class="hover:underline">สร้างแม่แบบความเสี่ยงใหม่ (Create a new Risk Template)</span></li>
+            <li><span class="hover:underline">สร้างรหัสการปฏิบัติงานหรืออันตรายใหม่ (Create a new Operation or Hazard code)</span></li>
+            <li><span class="hover:underline">อนุมัติหรือปฏิเสธแม่แบบความเสี่ยง (Approve or Reject a Risk Template)</span></li>
+            <li><span class="hover:underline">แนบเอกสารกับแม่แบบความเสี่ยง (Attach Documents to a Risk Template)</span></li>
+            <li><span class="hover:underline">แจกจ่ายแม่แบบความเสี่ยงไปยังเรือ (Distributing a Risk Template to Vessels)</span></li>
+            <li><span class="hover:underline">ดำเนินการประเมินความเสี่ยง (Conduct a Risk Assessment)</span></li>
+            <li><span class="hover:underline">จัดการความคิดเห็นในการประเมินความเสี่ยง (Handle Comments in Risk Assessment)</span></li>
+            <li><span class="hover:underline">พิมพ์การประเมินความเสี่ยง (Print a Risk Assessment)</span></li>
+            <li><span class="hover:underline">เรียนรู้เกี่ยวกับประวัติการประเมินความเสี่ยง (Learn About Risk Assessment History)</span></li>
+            <li><span class="hover:underline">ค้นหาประวัติการประเมินความเสี่ยง (Search for Risk Assessment History)</span></li>
+            <li><span class="hover:underline">เรียนรู้เกี่ยวกับใบอนุญาตทำงาน (Learn About Permit to Work)</span></li>
+            <li><span class="hover:underline">การทำงานกับแม่แบบใบอนุญาตทำงาน (Working with Permit to Work Templates)</span></li>
+            <li><span class="hover:underline">การใช้ประวัติใบอนุญาตทำงาน (Using Permit to Work History)</span></li>
+        </ul>
+
+        <div class="mt-8 pt-4 border-t border-gray-300">
+            <p class="font-bold text-gray-600">เกี่ยวกับตัวจัดการความเสี่ยง (About Risk Manager)</p>
+        </div>
+    </div>
+
+
+</body></html>
